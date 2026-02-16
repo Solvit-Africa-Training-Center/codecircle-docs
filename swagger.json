@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "paths": {
-    "/api/auth/register": {
+    "/api/v1/auth/register": {
       "post": {
         "description": "Creates a new user account and sends email verification link",
         "operationId": "Auth_register",
@@ -37,7 +37,7 @@
         ]
       }
     },
-    "/api/auth/login": {
+    "/api/v1/auth/login": {
       "post": {
         "description": "Authenticates user and returns access/refresh tokens. Previous sessions are automatically logged out (single device policy).",
         "operationId": "Auth_login",
@@ -76,7 +76,7 @@
         ]
       }
     },
-    "/api/auth/logout": {
+    "/api/v1/auth/logout": {
       "post": {
         "description": "Revokes all refresh tokens for the authenticated user",
         "operationId": "Auth_logout",
@@ -100,7 +100,7 @@
         ]
       }
     },
-    "/api/auth/verify-email": {
+    "/api/v1/auth/verify-email": {
       "get": {
         "description": "Verifies user email using the token sent via email",
         "operationId": "Auth_verifyEmail",
@@ -136,7 +136,7 @@
         ]
       }
     },
-    "/api/auth/resend-verification": {
+    "/api/v1/auth/resend-verification": {
       "post": {
         "description": "Sends a new verification email to the user",
         "operationId": "Auth_resendVerification",
@@ -171,7 +171,7 @@
         ]
       }
     },
-    "/api/auth/request-password-reset": {
+    "/api/v1/auth/request-password-reset": {
       "post": {
         "description": "Sends password reset link to user email",
         "operationId": "Auth_requestPasswordReset",
@@ -197,7 +197,7 @@
         ]
       }
     },
-    "/api/auth/reset-password": {
+    "/api/v1/auth/reset-password": {
       "post": {
         "description": "Resets user password using token from email. All sessions will be logged out.",
         "operationId": "Auth_resetPassword",
@@ -226,7 +226,7 @@
         ]
       }
     },
-    "/api/auth/change-password": {
+    "/api/v1/auth/change-password": {
       "post": {
         "description": "Changes password for authenticated user. Requires current password. All sessions will be logged out.",
         "operationId": "Auth_changePassword",
@@ -260,7 +260,7 @@
         ]
       }
     },
-    "/api/auth/oauth/login": {
+    "/api/v1/auth/oauth/login": {
       "post": {
         "description": "For mobile/SPA apps that handle OAuth client-side. Accepts OAuth provider data and returns tokens.",
         "operationId": "Auth_oauthLogin",
@@ -293,7 +293,7 @@
         ]
       }
     },
-    "/api/auth/oauth/link/{provider}": {
+    "/api/v1/auth/oauth/link/{provider}": {
       "post": {
         "description": "Links an OAuth provider account to the current user",
         "operationId": "Auth_linkOAuth",
@@ -336,7 +336,7 @@
         ]
       }
     },
-    "/api/auth/oauth/unlink/{provider}": {
+    "/api/v1/auth/oauth/unlink/{provider}": {
       "post": {
         "description": "Unlinks an OAuth provider account from the current user",
         "operationId": "Auth_unlinkOAuth",
@@ -372,7 +372,7 @@
         ]
       }
     },
-    "/api/auth/refresh": {
+    "/api/v1/auth/refresh": {
       "post": {
         "description": "Issues new access and refresh tokens using a valid refresh token",
         "operationId": "Auth_refreshTokens",
@@ -408,7 +408,7 @@
         ]
       }
     },
-    "/api/auth/oauth/google": {
+    "/api/v1/auth/oauth/google": {
       "get": {
         "description": "Redirects user to Google login page",
         "operationId": "OAuthCallback_initiateGoogle",
@@ -424,7 +424,7 @@
         ]
       }
     },
-    "/api/auth/oauth/github": {
+    "/api/v1/auth/oauth/github": {
       "get": {
         "description": "Redirects user to GitHub login page",
         "operationId": "OAuthCallback_initiateGithub",
@@ -440,7 +440,7 @@
         ]
       }
     },
-    "/api/users/register-for-test": {
+    "/api/v1/users/register-for-test": {
       "post": {
         "description": "Register a user account before taking a test. Upload CV and degree files from your local machine. Files will be uploaded to Cloudinary. User will receive credentials after passing the test.",
         "operationId": "Users_registerForTest",
@@ -536,7 +536,7 @@
         ]
       }
     },
-    "/api/users": {
+    "/api/v1/users": {
       "post": {
         "operationId": "Users_create",
         "parameters": [],
@@ -607,7 +607,7 @@
         ]
       }
     },
-    "/api/users/{id}": {
+    "/api/v1/users/{id}": {
       "get": {
         "operationId": "Users_findOne",
         "parameters": [
@@ -709,7 +709,7 @@
         ]
       }
     },
-    "/api/users/{id}/memberships": {
+    "/api/v1/users/{id}/memberships": {
       "get": {
         "operationId": "Users_getUserMemberships",
         "parameters": [
@@ -736,7 +736,7 @@
         ]
       }
     },
-    "/api/users/approve-creator": {
+    "/api/v1/users/approve-creator": {
       "post": {
         "operationId": "Users_approveCreator",
         "parameters": [],
@@ -767,7 +767,7 @@
         ]
       }
     },
-    "/api/users/reject-creator": {
+    "/api/v1/users/reject-creator": {
       "post": {
         "operationId": "Users_rejectCreator",
         "parameters": [],
@@ -798,7 +798,7 @@
         ]
       }
     },
-    "/api/users/activate-user": {
+    "/api/v1/users/activate-user": {
       "post": {
         "operationId": "Users_activateUser",
         "parameters": [],
@@ -829,7 +829,7 @@
         ]
       }
     },
-    "/api/categories": {
+    "/api/v1/categories": {
       "post": {
         "operationId": "Categories_create",
         "parameters": [],
@@ -940,7 +940,7 @@
         ]
       }
     },
-    "/api/tests": {
+    "/api/v1/tests": {
       "post": {
         "operationId": "Tests_create",
         "parameters": [],
@@ -1053,7 +1053,7 @@
         ]
       }
     },
-    "/api/tests/category/{categoryId}/{type}": {
+    "/api/v1/tests/category/{categoryId}/{type}": {
       "get": {
         "operationId": "Tests_findByCategory",
         "parameters": [
@@ -1098,7 +1098,7 @@
         ]
       }
     },
-    "/api/tests/category/{categoryId}/creator-test": {
+    "/api/v1/tests/category/{categoryId}/creator-test": {
       "get": {
         "operationId": "Tests_getCreatorTestByCategory",
         "parameters": [
@@ -1130,7 +1130,7 @@
         ]
       }
     },
-    "/api/tests/club/{clubId}/member-test": {
+    "/api/v1/tests/club/{clubId}/member-test": {
       "get": {
         "operationId": "Tests_getMemberTestByClub",
         "parameters": [
@@ -1162,7 +1162,7 @@
         ]
       }
     },
-    "/api/tests/{id}": {
+    "/api/v1/tests/{id}": {
       "get": {
         "operationId": "Tests_findOne",
         "parameters": [
@@ -1257,7 +1257,7 @@
         ]
       }
     },
-    "/api/tests/submit": {
+    "/api/v1/tests/submit": {
       "post": {
         "operationId": "Tests_submitTest",
         "parameters": [],
@@ -1282,7 +1282,7 @@
         ]
       }
     },
-    "/api/tests/attempts/all": {
+    "/api/v1/tests/attempts/all": {
       "get": {
         "operationId": "Tests_getAllAttempts",
         "parameters": [
@@ -1385,7 +1385,7 @@
         ]
       }
     },
-    "/api/tests/user/{userId}/attempts": {
+    "/api/v1/tests/user/{userId}/attempts": {
       "get": {
         "operationId": "Tests_getUserAttempts",
         "parameters": [
@@ -1477,7 +1477,7 @@
         ]
       }
     },
-    "/api/categories/active": {
+    "/api/v1/categories/active": {
       "get": {
         "operationId": "Categories_findAllActive",
         "parameters": [],
@@ -1502,7 +1502,7 @@
         ]
       }
     },
-    "/api/categories/{id}": {
+    "/api/v1/categories/{id}": {
       "get": {
         "operationId": "Categories_findOne",
         "parameters": [
@@ -1613,7 +1613,7 @@
         ]
       }
     },
-    "/api/categories/slug/{slug}": {
+    "/api/v1/categories/slug/{slug}": {
       "get": {
         "operationId": "Categories_findBySlug",
         "parameters": [
@@ -1649,7 +1649,7 @@
         ]
       }
     },
-    "/api/categories/{id}/hard": {
+    "/api/v1/categories/{id}/hard": {
       "delete": {
         "operationId": "Categories_hardDelete",
         "parameters": [
@@ -1680,7 +1680,7 @@
         ]
       }
     },
-    "/api/clubs": {
+    "/api/v1/clubs": {
       "post": {
         "operationId": "Clubs_create",
         "parameters": [],
@@ -1794,7 +1794,7 @@
         ]
       }
     },
-    "/api/clubs/active": {
+    "/api/v1/clubs/active": {
       "get": {
         "operationId": "Clubs_findAllActive",
         "parameters": [],
@@ -1819,7 +1819,7 @@
         ]
       }
     },
-    "/api/clubs/category/{categoryId}": {
+    "/api/v1/clubs/category/{categoryId}": {
       "get": {
         "operationId": "Clubs_findByCategory",
         "parameters": [
@@ -1854,7 +1854,7 @@
         ]
       }
     },
-    "/api/clubs/creator/{creatorId}": {
+    "/api/v1/clubs/creator/{creatorId}": {
       "get": {
         "operationId": "Clubs_findByCreator",
         "parameters": [
@@ -1894,7 +1894,7 @@
         ]
       }
     },
-    "/api/clubs/{id}": {
+    "/api/v1/clubs/{id}": {
       "get": {
         "operationId": "Clubs_findOne",
         "parameters": [
@@ -2011,7 +2011,7 @@
         ]
       }
     },
-    "/api/clubs/{id}/hard": {
+    "/api/v1/clubs/{id}/hard": {
       "delete": {
         "operationId": "Clubs_hardDelete",
         "parameters": [
